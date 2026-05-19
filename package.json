@@ -1,0 +1,16 @@
+{
+  "name": "discord-claude-bot",
+  "version": "1.0.0",
+  "description": "Discord bot powered by Claude API",
+  "main": "discord-bot.js",
+  "type": "module",
+  "scripts": {
+    "start": "node discord-bot.js",
+    "dev": "node --watch discord-bot.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.36.0",
+    "discord.js": "^14.16.0",
+    "dotenv": "^16.4.0"
+  }
+}
